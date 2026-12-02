@@ -23,7 +23,7 @@ HTML · Bootstrap 5.3 · Axios · Ubidots REST API · GitHub Actions for GitHub 
 
 ## Run it
 
-Untested since 2025. Open `index.html` in a browser; it needs a Ubidots account with a `pesoinvent` device, and the token is set in the script at the bottom of the page. `.github/workflows/static.yml` deploys the repository to GitHub Pages on every push to `main`.
+Untested since 2025. Open `index.html` in a browser; it needs a Ubidots account with a `pesoinvent` device, and you put your Ubidots token in the empty `TOKEN` constant in the script at the bottom of the page. `.github/workflows/static.yml` deploys the repository to GitHub Pages on every push to `main`.
 
 ## Structure
 
